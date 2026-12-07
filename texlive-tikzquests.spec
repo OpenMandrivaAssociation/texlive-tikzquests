@@ -4,10 +4,10 @@
 Name:		texlive-%{tl_name}
 Epoch:		1
 Version:	2.3
-Release:	%{tl_revision}.1
+Release:	%{tl_revision}.2
 Summary:	A parametric questions repositories framework
 Group:		Publishing
-URL:		https://www.ctan.org/tex-archive/macros/latex/contrib/tikzquests
+URL:		https://ctan.org/pkg/%{tl_name}
 License:	lppl1.3c agpl3
 Source0:	https://mirrors.ctan.org/systems/texlive/tlnet/archive/tikzquests.r%{tl_revision}.tar.xz
 Source1:	https://mirrors.ctan.org/systems/texlive/tlnet/archive/tikzquests.doc.r%{tl_revision}.tar.xz
